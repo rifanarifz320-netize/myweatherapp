@@ -14,7 +14,7 @@ async function Weather({searchParams}:Obj) {
   <div className="max-w-5xl mx-auto bg-white p-8 rounded-2xl shadow-md">
 
     <h1 className="text-blue-900 text-3xl font-bold">
-      Weather App
+      Weather App-new
     </h1>
 
     <p className="text-sm text-gray-500 mt-1">
